@@ -32,9 +32,9 @@
     "handle": "@pv.renovaveis",
     "url": "https://instagram.com/pv.renovaveis"
   },
-  "hours": "[Horário: Seg. a Sex., 08h às 18h — editável]",
+  "hours": "[Horário: Seg. a Sex., 08h às 18h]",
   "legal": {
-    "addressOrCnpj": "[Endereço / CNPJ — placeholder editável]",
+    "addressOrCnpj": "[Endereço / CNPJ]",
     "copyrightYear": 2026
   },
   "seo": {
