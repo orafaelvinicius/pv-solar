@@ -1,0 +1,94 @@
+{
+  "name": "PV SOLAR",
+  "fullName": "PV SOLAR | Energia Solar em Natal",
+  "tagline": "Energia Solar em Natal",
+  "city": "Natal",
+  "state": "RN",
+  "serviceArea": "Natal, Parnamirim e região metropolitana (RN)",
+  "neighborhoods": [
+    "Capim Macio",
+    "Ponta Negra",
+    "Candelária",
+    "Tirol",
+    "Petrópolis",
+    "Lagoa Nova",
+    "Nova Parnamirim",
+    "Parnamirim"
+  ],
+  "whatsapp": {
+    "number": "5584991738009",
+    "display": "(84) 99173-8009",
+    "defaultMessages": {
+      "header": "Olá! Vim pelo site da PV SOLAR e gostaria de falar com vendas.",
+      "hero": "Olá! Gostaria de simular minha economia com energia solar em Natal.",
+      "floating": "Olá! Vim pelo site da PV SOLAR e quero simular energia solar.",
+      "closing": "Olá! Quero falar com vendas da PV SOLAR para receber um orçamento.",
+      "residential": "Olá! Quero um orçamento de energia solar residencial em Natal.",
+      "commercial": "Olá! Quero um orçamento de energia solar comercial para minha empresa.",
+      "rural": "Olá! Quero um estudo personalizado para projeto rural ou condomínio."
+    }
+  },
+  "instagram": {
+    "handle": "@pv.renovaveis",
+    "url": "https://instagram.com/pv.renovaveis"
+  },
+  "hours": "[Horário: Seg. a Sex., 08h às 18h — editável]",
+  "legal": {
+    "addressOrCnpj": "[Endereço / CNPJ — placeholder editável]",
+    "copyrightYear": 2026
+  },
+  "seo": {
+    "title": "PV SOLAR | Energia Solar em Natal — Orçamento pelo WhatsApp",
+    "description": "Soluções completas em energia solar fotovoltaica em Natal e Grande Natal: estudo de viabilidade, projeto de engenharia, instalação e homologação junto à concessionária.",
+    "siteUrl": "https://pv-solar-natal.vercel.app",
+    "ogImage": "/images/hero-natal.png"
+  },
+  "projects": [
+    {
+      "id": "residencial",
+      "tag": "[Exemplo editável] • Residencial",
+      "title": "Residência em Natal",
+      "description": "Instalação em telhado cerâmico com acabamento discreto e monitoramento integrado.",
+      "image": "/images/projeto-residencial.png",
+      "alt": "Projeto ilustrativo residencial em Natal com módulos fotovoltaicos em telhado"
+    },
+    {
+      "id": "comercial",
+      "tag": "[Exemplo editável] • Comercial",
+      "title": "Comércio na Grande Natal",
+      "description": "Estrutura em telhado metálico projetada para reduzir custos fixos da operação.",
+      "image": "/images/projeto-comercial.png",
+      "alt": "Projeto ilustrativo comercial em telhado metálico na Grande Natal"
+    },
+    {
+      "id": "rural",
+      "tag": "[Exemplo editável] • Rural / Solo",
+      "title": "Estrutura de Solo no RN",
+      "description": "Solução em solo com estrutura galvanizada para propriedades rurais e usinas.",
+      "image": "/images/projeto-rural.png",
+      "alt": "Projeto ilustrativo em estrutura galvanizada de solo no Rio Grande do Norte"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quanto posso economizar na conta de energia?",
+      "answer": "A redução costuma ser bastante expressiva, mas depende do seu perfil de consumo em kWh, do dimensionamento do sistema, da taxa mínima da concessionária (custo de disponibilidade) e das regras vigentes de compensação de energia no Brasil. Por isso elaboramos um estudo personalizado antes de qualquer fechamento."
+    },
+    {
+      "question": "Funciona em dias nublados ou à noite?",
+      "answer": "Sim. Em dias nublados os painéis continuam gerando energia pela radiação solar difusa, em menor intensidade. À noite, seu imóvel utiliza normalmente a energia da rede elétrica, que é compensada pelos créditos gerados durante os períodos de sol."
+    },
+    {
+      "question": "Existem opções de parcelamento ou financiamento?",
+      "answer": "Sim. Trabalhamos com diferentes condições de pagamento e linhas de financiamento para energia solar disponíveis no mercado. Durante o atendimento no WhatsApp, apresentamos as alternativas adequadas ao seu projeto."
+    },
+    {
+      "question": "A PV SOLAR cuida da homologação na concessionária?",
+      "answer": "Sim. Nossa equipe acompanha todo o processo técnico e documental junto à concessionária local, desde a solicitação de acesso até a vistoria final e troca do medidor."
+    },
+    {
+      "question": "Qual é a durabilidade, manutenção e garantia média do sistema?",
+      "answer": "Sistemas fotovoltaicos são projetados para longa vida útil (tipicamente superior a 25 anos para os módulos) com manutenção simples, baseada principalmente em limpeza periódica dos painéis. Os prazos exatos de garantia de equipamentos e serviço constam detalhados na sua proposta."
+    }
+  ]
+}

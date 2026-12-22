@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  /* Editorial Solar Engineering Palette */
+  --color-petrol-950: #071626;
+  --color-petrol-900: #0b2239;
+  --color-petrol-800: #13314d;
+  --color-petrol-700: #1e4266;
+  --color-petrol-200: #c3d5e8;
+  --color-petrol-100: #e3ecf5;
+
+  --color-limestone: #f6f4ef;
+  --color-limestone-alt: #edeae2;
+  --color-surface: #ffffff;
+  --color-rule: #d8d2c5;
+  --color-rule-strong: #bdb5a4;
+
+  --color-ink: #111827;
+  --color-ink-muted: #4b5563;
+  --color-ink-subtle: #6b7280;
+
+  --color-amber-solar: #f59e0b;
+  --color-amber-deep: #b45309;
+  --color-amber-tint: #fef3c7;
+
+  /* Reserved strictly for direct WhatsApp conversion actions */
+  --color-whatsapp: #15803d;
+  --color-whatsapp-hover: #166534;
+
+  /* Typography */
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-padding-top: 5rem;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-amber-solar);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
