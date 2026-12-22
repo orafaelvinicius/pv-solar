@@ -46,7 +46,7 @@
   "projects": [
     {
       "id": "residencial",
-      "tag": "[Exemplo editável] • Residencial",
+      "tag": "• Residencial",
       "title": "Residência em Natal",
       "description": "Instalação em telhado cerâmico com acabamento discreto e monitoramento integrado.",
       "image": "/images/projeto-residencial.png",
@@ -54,7 +54,7 @@
     },
     {
       "id": "comercial",
-      "tag": "[Exemplo editável] • Comercial",
+      "tag": "• Comercial",
       "title": "Comércio na Grande Natal",
       "description": "Estrutura em telhado metálico projetada para reduzir custos fixos da operação.",
       "image": "/images/projeto-comercial.png",
@@ -62,7 +62,7 @@
     },
     {
       "id": "rural",
-      "tag": "[Exemplo editável] • Rural / Solo",
+      "tag": "• Rural / Solo",
       "title": "Estrutura de Solo no RN",
       "description": "Solução em solo com estrutura galvanizada para propriedades rurais e usinas.",
       "image": "/images/projeto-rural.png",
